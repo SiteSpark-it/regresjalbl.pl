@@ -10,14 +10,14 @@ import { articleCards, homeFaq, serviceCards, siteData, snippetAnswers } from '.
 import { knowledgeArticles } from '../content/articles';
 import { faqSchema, organizationSchema, personSchema, serviceSchema, websiteSchema } from '../content/schema';
 
-const title = 'Regresja LBL — sesja Life Between Lives krok po kroku';
-const description = 'Regresja LBL w Instytucie Regresji: czym jest Life Between Lives, jak wygląda sesja, ile trwa, jak się przygotować oraz jak zapytać o termin.';
+const title = 'Regresja LBL: czym jest, przebieg sesji i cena';
+const description = 'Czym jest regresja LBL i jak wygląda sesja Life Between Lives? Poznaj przebieg, czas, cenę, przygotowanie oraz sesje online i w Rzeszowie.';
 ---
 
 <BaseLayout title={title} description={description} path="/" schema={[websiteSchema(), organizationSchema(), personSchema(), serviceSchema('/'), faqSchema(homeFaq)]}>
   <Hero
-    title="Regresja LBL: życie między wcieleniami"
-    subtitle="Pogłębiona sesja Life Between Lives dla osób, które chcą przyjrzeć się relacjom, poczuciu celu i doświadczeniu pomiędzy wcieleniami. Sesje prowadzi Instytut Regresji — online oraz w Rzeszowie."
+    title="Regresja LBL: czym jest i jak wygląda sesja?"
+    subtitle="Spokojny przewodnik po Life Between Lives: od przygotowania i głębokiego transu po życie między wcieleniami i integrację. Sesje online oraz w Rzeszowie prowadzi Instytut Regresji."
     ctaLabel={siteData.cta.label}
     ctaHref={siteData.cta.url}
     secondaryLabel="Zobacz przebieg sesji"
@@ -35,7 +35,17 @@ const description = 'Regresja LBL w Instytucie Regresji: czym jest Life Between 
     </div>
   </section>
 
-  <section class="section-space bg-[#edf7fa]" aria-labelledby="institute-session-title">
+  <nav class="border-b border-ink-950/10 bg-warm-50 py-5" aria-label="Najważniejsze części przewodnika">
+    <div class="container-page flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold">
+      <a href="#co-oznacza-lbl">Co oznacza LBL?</a>
+      <a href="#przebieg-sesji">Przebieg sesji</a>
+      <a href="#lbl-a-plr">LBL a PLR</a>
+      <a href="#dla-kogo">Dla kogo?</a>
+      <a href="/sesja/#kontakt">Kontakt i terminy</a>
+    </div>
+  </nav>
+
+  <section class="section-space bg-[#edf7fa]" id="sesja-lbl" aria-labelledby="institute-session-title">
     <div class="container-page grid gap-10 lg:grid-cols-[0.43fr_0.57fr] lg:gap-16">
       <div>
         <p class="text-sm font-bold text-gold-700">Oferta sesji</p>
@@ -116,7 +126,7 @@ const description = 'Regresja LBL w Instytucie Regresji: czym jest Life Between 
     </div>
   </section>
 
-  <section class="section-space bg-[#edf7fa]" aria-labelledby="process-title">
+  <section class="section-space bg-[#edf7fa]" id="przebieg-sesji" aria-labelledby="process-title">
     <div class="container-page">
       <div class="max-w-3xl">
         <h2 id="process-title" class="section-heading text-ink-950">Jak wygląda sesja regresji LBL?</h2>
@@ -128,11 +138,15 @@ const description = 'Regresja LBL w Instytucie Regresji: czym jest Life Between 
         <li class="border-t-2 border-gold-500 pt-5"><span class="text-sm font-bold text-gold-700">03</span><h3 class="mt-2 text-xl font-bold text-ink-950">Doświadczenie LBL</h3><p class="mt-3 text-sm leading-7 text-slate-700">Praca może objąć poprzednie wcielenie, przejście między etapami i pytania dotyczące życia między wcieleniami.</p></li>
         <li class="border-t-2 border-gold-500 pt-5"><span class="text-sm font-bold text-gold-700">04</span><h3 class="mt-2 text-xl font-bold text-ink-950">Powrót i integracja</h3><p class="mt-3 text-sm leading-7 text-slate-700">Po sesji jest czas na omówienie wrażeń, uporządkowanie notatek i spokojne przejście do codzienności.</p></li>
       </ol>
+      <p class="mt-8 max-w-4xl text-base leading-8 text-slate-700">
+        Głęboki trans nie oznacza utraty kontaktu. Podczas sesji uczestnik nadal rozmawia z prowadzącym, może zgłaszać
+        wątpliwości, zrobić przerwę lub zatrzymać proces. Prowadzenie pomaga utrzymać kierunek, ale nie narzuca gotowej historii.
+      </p>
       <a class="button-secondary mt-8" href="/sesja/">Przeczytaj pełny opis sesji</a>
     </div>
   </section>
 
-  <section class="section-space bg-warm-50" aria-labelledby="comparison-title">
+  <section class="section-space bg-warm-50" id="lbl-a-plr" aria-labelledby="comparison-title">
     <div class="container-page">
       <div class="max-w-3xl">
         <h2 id="comparison-title" class="section-heading text-ink-950">Regresja LBL a regresja poprzednich wcieleń</h2>
@@ -153,7 +167,7 @@ const description = 'Regresja LBL w Instytucie Regresji: czym jest Life Between 
     </div>
   </section>
 
-  <section class="section-space bg-white" aria-labelledby="leader-title">
+  <section class="section-space bg-white" id="prowadzacy" aria-labelledby="leader-title">
     <div class="container-page grid gap-10 lg:grid-cols-[0.38fr_0.62fr] lg:gap-16">
       <div>
         <p class="text-sm font-bold text-gold-700">Prowadzenie sesji</p>
@@ -174,9 +188,9 @@ const description = 'Regresja LBL w Instytucie Regresji: czym jest Life Between 
     </div>
   </section>
 
-  <section class="border-y border-ink-950/10 bg-warm-100 py-10" aria-labelledby="brama-title">
+  <section class="border-y border-ink-950/10 bg-warm-100 py-10" aria-labelledby="classic-title">
     <div class="container-page grid gap-6 lg:grid-cols-[0.35fr_0.65fr] lg:items-center">
-      <h2 id="brama-title" class="text-2xl font-bold text-ink-950">Regresja LBL w klasycznym kierunku</h2>
+      <h2 id="classic-title" class="text-2xl font-bold text-ink-950">Pełna sesja LBL, nie krótka wizualizacja</h2>
       <p class="text-base leading-8 text-slate-700">
         Najważniejszym tematem tej strony jest klasyczna regresja LBL: przygotowanie, głęboki trans, doświadczenie życia między
         wcieleniami, relacje duszy i spokojna integracja po sesji.
@@ -185,9 +199,28 @@ const description = 'Regresja LBL w Instytucie Regresji: czym jest Life Between 
     </div>
   </section>
 
+  <section class="section-space bg-white" id="dla-kogo" aria-labelledby="for-whom-title">
+    <div class="container-page grid gap-10 lg:grid-cols-[0.38fr_0.62fr] lg:gap-16">
+      <div>
+        <h2 id="for-whom-title" class="section-heading text-ink-950">Dla kogo regresja LBL może mieć sens?</h2>
+      </div>
+      <article class="prose-site">
+        <p>
+          Regresja LBL może być dobrym wyborem dla osoby, która chce wyjść poza pojedynczą historię poprzedniego wcielenia.
+          Często pojawiają się pytania o ważne relacje, powtarzające się motywy, poczucie celu, drogę duszy albo szerszy kontekst
+          obecnego życia. Nie trzeba przy tym zakładać z góry, co dokładnie wydarzy się podczas sesji.
+        </p>
+        <p>
+          Warto odłożyć spotkanie, gdy ktoś jest w ostrym kryzysie, pod wpływem substancji, w silnym rozregulowaniu albo szuka
+          diagnozy czy leczenia. Krótka rozmowa przed rezerwacją służy sprawdzeniu, czy to właściwy moment i forma pracy.
+        </p>
+      </article>
+    </div>
+  </section>
+
   <ConsultationPath />
 
-  <section class="section-space bg-white" aria-labelledby="topics-title">
+  <section class="section-space bg-white" id="najwazniejsze-tematy" aria-labelledby="topics-title">
     <div class="container-page">
       <div class="max-w-3xl">
         <h2 id="topics-title" class="section-heading text-ink-950">Najważniejsze tematy</h2>

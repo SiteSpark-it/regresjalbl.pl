@@ -50,17 +50,16 @@
     { href: '/regresja-miedzy-wcieleniami/', label: 'Między wcieleniami' },
     { href: '/o-macieju/', label: 'Prowadzący' },
     { href: '/artykuly/', label: 'Baza wiedzy' },
-    { href: '/faq/', label: 'FAQ' },
-    { href: '/regresja-lbl/', label: 'Klasyczne LBL' }
+    { href: '/faq/', label: 'FAQ' }
   ],
   footerLinks: [
     { href: '/', label: 'Regresja LBL' },
     { href: '/life-between-lives/', label: 'Life Between Lives i Michael Newton' },
     { href: '/regresja-poprzednich-wcielen/', label: 'Regresja poprzednich wcieleń' },
     { href: '/regresja-miedzy-wcieleniami/', label: 'Regresja między wcieleniami' },
-    { href: '/regresja-lbl/', label: 'Klasyczne LBL' },
     { href: '/o-macieju/', label: 'Polecany prowadzący' },
     { href: '/sesja/', label: 'Sesja regresji LBL' },
+    { href: '/artykuly/', label: 'Baza wiedzy' },
     { href: '/faq/', label: 'FAQ' }
   ],
 };
@@ -243,10 +242,10 @@ export const serviceCards = [
     href: '/life-between-lives/'
   },
   {
-    title: 'Klasyczna regresja LBL',
+    title: 'LBL a poprzednie wcielenia',
     description:
-      'Klasyczna sesja LBL: głęboki trans, praca z życiem między wcieleniami, relacjami duszy i spokojną integracją.',
-    href: '/regresja-lbl/'
+      'Najważniejsze różnice między sesją Life Between Lives a pracą skupioną na jednym poprzednim wcieleniu.',
+    href: '/regresja-poprzednich-wcielen/'
   }
 ];
 
@@ -266,11 +265,11 @@ export const articleCards = [
     meta: 'porównanie'
   },
   {
-    title: 'Klasyczna regresja LBL',
+    title: 'Regresja między wcieleniami',
     description:
-      'Jak wygląda przygotowanie, głęboki trans, prowadzenie sesji Life Between Lives i spokojna integracja doświadczenia.',
-    href: '/regresja-lbl/',
-    meta: 'sesja LBL'
+      'Pogłębione wyjaśnienie przestrzeni między wcieleniami, relacji duszy i pytań wnoszonych do sesji.',
+    href: '/regresja-miedzy-wcieleniami/',
+    meta: 'przewodnik'
   },
   {
     title: 'Jak przygotować się do sesji',

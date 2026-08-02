@@ -9,7 +9,9 @@ export function websiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': `${siteData.domain}/#website`,
     name: siteData.name,
+    alternateName: 'regresjalbl.pl',
     url: siteData.domain,
     inLanguage: siteData.language,
     description:
@@ -21,6 +23,7 @@ export function personSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Person',
+    '@id': `${siteData.domain}/o-macieju/#person`,
     name: siteData.author.name,
     url: new URL('/o-macieju/', siteData.domain).toString(),
     jobTitle: 'Prowadzący sesje regresji LBL i regresji duchowej',
@@ -35,6 +38,7 @@ export function personSchema() {
     ],
     worksFor: {
       '@type': 'Organization',
+      '@id': `${siteData.instituteLink.url}#organization`,
       name: siteData.instituteLink.label,
       url: siteData.instituteLink.url
     }
@@ -45,6 +49,7 @@ export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${siteData.instituteLink.url}#organization`,
     name: siteData.instituteLink.label,
     url: siteData.instituteLink.url,
     email: siteData.contact.email,
@@ -55,21 +60,24 @@ export function organizationSchema() {
       telephone: siteData.contact.phone,
       email: siteData.contact.email,
       availableLanguage: 'Polish'
-    },
-    sameAs: [siteData.instituteLink.lblUrl]
+    }
   };
 }
 
 export function serviceSchema(path = '/') {
+  const url = new URL(path, siteData.domain).toString();
+
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': `${url}#service`,
     name: 'Regresja między wcieleniami LBL',
     serviceType: 'Regresja Life Between Lives',
     provider: {
       '@type': 'Organization',
+      '@id': `${siteData.instituteLink.url}#organization`,
       name: siteData.instituteLink.label,
-      url: siteData.instituteLink.lblUrl,
+      url: siteData.instituteLink.url,
       telephone: siteData.contact.phone,
       email: siteData.contact.email
     },
@@ -77,7 +85,7 @@ export function serviceSchema(path = '/') {
       '@type': 'Country',
       name: 'Polska'
     },
-    url: new URL(path, siteData.domain).toString(),
+    url,
     description:
       'Pogłębiona sesja regresji LBL poświęcona doświadczeniu życia między wcieleniami, obejmująca przygotowanie, prowadzenie i integrację. Dostępna online oraz stacjonarnie w Rzeszowie.',
     offers: {
@@ -95,31 +103,6 @@ export function serviceSchema(path = '/') {
         telephone: siteData.contact.phone,
         contactType: 'consultation'
       }
-    }
-  };
-}
-
-export function classicLblServiceSchema(path = '/regresja-lbl/') {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    name: 'Regresja LBL',
-    serviceType: 'Regresja Life Between Lives',
-    provider: {
-      '@type': 'Person',
-      name: siteData.author.name,
-      url: new URL('/o-macieju/', siteData.domain).toString()
-    },
-    areaServed: {
-      '@type': 'Country',
-      name: 'Polska'
-    },
-    url: new URL(path, siteData.domain).toString(),
-    description:
-      'Sesja regresji LBL prowadzona w głębokim transie, obejmująca przygotowanie, pracę z życiem między wcieleniami i spokojną integrację doświadczenia.',
-    offers: {
-      '@type': 'Offer',
-      url: new URL('/sesja/#kontakt', siteData.domain).toString()
     }
   };
 }
