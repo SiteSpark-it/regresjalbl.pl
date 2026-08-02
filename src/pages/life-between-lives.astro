@@ -18,7 +18,7 @@ const pageFaq = [
 ];
 ---
 
-<BaseLayout title={title} description={description} path="/life-between-lives/" schema={[websiteSchema(), organizationSchema(), personSchema(), serviceSchema('/life-between-lives/'), breadcrumbSchema(breadcrumbs), articleSchema('/life-between-lives/', title, description), faqSchema(pageFaq)]}>
+<BaseLayout title={title} description={description} path="/life-between-lives/" schema={[websiteSchema(), organizationSchema(), personSchema(), serviceSchema(), breadcrumbSchema(breadcrumbs), articleSchema('/life-between-lives/', title, description), faqSchema(pageFaq)]}>
   <Breadcrumbs items={breadcrumbs} />
   <PageIntro
     title="Life Between Lives — czym jest LBL?"
@@ -47,8 +47,8 @@ const pageFaq = [
           Z czasem wokół tego podejścia powstały szkolenia, organizacje i różne sposoby prowadzenia sesji.
         </p>
         <p>
-          Informacje o dorobku Newtona i współczesnych programach można znaleźć na
-          <a href={siteData.externalLinks.mni} rel="noopener noreferrer">michaelnewton.org</a>. Na tej stronie skupiamy się
+          Informacje o dorobku Newtona i współczesnej działalności organizacji można znaleźć na
+          <a href={siteData.externalLinks.mniLbl} rel="noopener noreferrer">oficjalnej stronie Michael Newton Institute</a>. Na tej stronie skupiamy się
           przede wszystkim na tym, czego osoba zainteresowana LBL potrzebuje przed własną sesją.
         </p>
       </article>

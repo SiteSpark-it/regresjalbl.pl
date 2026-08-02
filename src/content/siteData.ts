@@ -33,7 +33,9 @@
       'Maciej Masłanka prowadzi sesje regresji LBL, regresji poprzednich wcieleń i regresji duchowej. Studiuje psychologię w Warszawie, ukończył szkolenia z regresji oraz hipnozy regresyjnej i rozwija warsztat klasycznej pracy LBL.'
   },
   externalLinks: {
-    mni: 'https://michaelnewton.org',
+    mni: 'https://www.newtoninstitute.org/',
+    mniLbl: 'https://www.newtoninstitute.org/life-between-lives/',
+    michaelNewtonInfo: 'https://michaelnewton.org',
     michaelNewtonPl: 'https://michaelnewton.pl',
     institutePl: 'https://instytutmichaelanewtona.pl',
     newtonInstitutePl: 'https://instytutnewtona.pl',

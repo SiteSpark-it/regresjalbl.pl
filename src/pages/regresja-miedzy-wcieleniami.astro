@@ -33,7 +33,7 @@ const pageFaq = [
   title={title}
   description={description}
   path="/regresja-miedzy-wcieleniami/"
-  schema={[websiteSchema(), organizationSchema(), personSchema(), serviceSchema('/regresja-miedzy-wcieleniami/'), breadcrumbSchema(breadcrumbs), articleSchema('/regresja-miedzy-wcieleniami/', title, description), faqSchema(pageFaq)]}
+  schema={[websiteSchema(), organizationSchema(), personSchema(), serviceSchema(), breadcrumbSchema(breadcrumbs), articleSchema('/regresja-miedzy-wcieleniami/', title, description), faqSchema(pageFaq)]}
 >
   <Breadcrumbs items={breadcrumbs} />
   <PageIntro

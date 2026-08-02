@@ -40,7 +40,7 @@ const pageFaq = [
   title={title}
   description={description}
   path="/sesja/"
-  schema={[websiteSchema(), personSchema(), serviceSchema('/sesja/'), breadcrumbSchema(breadcrumbs), articleSchema('/sesja/', title, description), faqSchema(pageFaq)]}
+  schema={[websiteSchema(), personSchema(), serviceSchema(), breadcrumbSchema(breadcrumbs), articleSchema('/sesja/', title, description), faqSchema(pageFaq)]}
 >
   <Breadcrumbs items={breadcrumbs} />
   <PageIntro

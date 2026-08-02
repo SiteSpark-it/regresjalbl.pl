@@ -64,8 +64,8 @@ export function organizationSchema() {
   };
 }
 
-export function serviceSchema(path = '/') {
-  const url = new URL(path, siteData.domain).toString();
+export function serviceSchema() {
+  const url = new URL('/sesja/', siteData.domain).toString();
 
   return {
     '@context': 'https://schema.org',
@@ -147,11 +147,13 @@ export function articleSchema(path: string, headline: string, description: strin
     inLanguage: siteData.language,
     author: {
       '@type': 'Organization',
+      '@id': `${siteData.domain}/#publisher`,
       name: siteData.name,
       url: siteData.domain
     },
     publisher: {
       '@type': 'Organization',
+      '@id': `${siteData.domain}/#publisher`,
       name: siteData.name,
       url: siteData.domain
     },
@@ -182,11 +184,13 @@ export function blogPostingSchema(
     image: new URL(siteData.defaultImage, siteData.domain).toString(),
     author: {
       '@type': 'Organization',
+      '@id': `${siteData.domain}/#publisher`,
       name: siteData.name,
       url: siteData.domain
     },
     publisher: {
       '@type': 'Organization',
+      '@id': `${siteData.domain}/#publisher`,
       name: siteData.name,
       url: siteData.domain,
       logo: {
