@@ -110,7 +110,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
     excerpt:
       'Regresja nie musi zaczynać się od deklaracji wiary. Można wejść w sesję z duchowym przekonaniem, ostrożną ciekawością albo sceptycyzmem i nadal uważnie pracować z tym, co się pojawia.',
     published: '2026-07-10',
-    modified: '2026-07-10',
+    modified: '2026-07-22',
     readingTime: '7 min czytania',
     category: 'Podstawy regresji',
     directAnswer:
@@ -410,7 +410,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
     excerpt:
       'Dobry opis metody to za mało. Przed zapisem warto sprawdzić, jak prowadzący rozmawia o granicach, czego nie obiecuje, jak przygotowuje uczestnika i co dzieje się po zakończeniu sesji.',
     published: '2026-07-10',
-    modified: '2026-07-10',
+    modified: '2026-07-22',
     readingTime: '9 min czytania',
     category: 'Świadomy wybór',
     directAnswer:
