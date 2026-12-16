@@ -3,6 +3,11 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # Consolidate explicit index files without redirecting internal DirectoryIndex requests.
+  RewriteCond %{THE_REQUEST} \s/+[^?\s]*index\.html(?:[?\s]) [NC]
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^((?:[a-zA-Z0-9_-]+/)*)index\.html$ https://regresjalbl.pl/$1 [R=301,L,NE]
+
   RewriteRule ^(?:regresja-lbl|brama-dusz-lbl)(?:/|\.html)?$ https://regresjalbl.pl/ [L,R=301]
   RewriteCond %{HTTPS} !=on [OR]
   RewriteCond %{HTTP_HOST} ^www\.regresjalbl\.pl$ [NC]
