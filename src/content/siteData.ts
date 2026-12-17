@@ -18,7 +18,7 @@
   session: {
     duration: '2,5–3,5 godziny',
     format: 'online lub stacjonarnie w Rzeszowie',
-    price: 'od 1110 zł'
+    price: 'od 1200 zł'
   },
   contact: {
     phone: '+48 455 448 119',
@@ -100,7 +100,7 @@ export const homeFaq: FaqItem[] = [
   {
     question: 'Ile trwa sesja regresji?',
     answer:
-      'Standardowa sesja regresji LBL trwa zwykle od 2,5 do 3,5 godziny. Ten czas obejmuje krótkie przygotowanie, prowadzenie przez właściwe doświadczenie oraz spokojny powrót i pierwsze omówienie. Warto zostawić sobie również wolniejszą część dnia po spotkaniu, bez ważnych obowiązków i pośpiechu.'
+      'Standardowa sesja regresji LBL trwa zwykle od 2,5 do 3,5 godziny. Ten czas obejmuje prowadzenie, spokojny powrót i pierwsze omówienie. Na rozmowę przygotowawczą przed sesją dolicz 15–45 minut. Warto zostawić sobie również wolniejszą część dnia po spotkaniu, bez ważnych obowiązków i pośpiechu.'
   },
   {
     question: 'Czy to jest terapia albo diagnoza?',
@@ -148,7 +148,7 @@ export const snippetAnswers = [
   {
     question: 'Ile trwa sesja regresji?',
     answer:
-      'Sesja regresji LBL trwa zwykle od 2,5 do 3,5 godziny. Obejmuje przygotowanie, wejście w stan skupienia, właściwą pracę i spokojne domknięcie. Warto zarezerwować sobie również czas po spotkaniu, aby bez pośpiechu zapisać wrażenia i odpocząć.'
+      'Sesja regresji LBL trwa zwykle od 2,5 do 3,5 godziny. Obejmuje wejście w stan skupienia, właściwą pracę i spokojne domknięcie. Rozmowa przygotowawcza trwa dodatkowe 15–45 minut. Warto zarezerwować sobie również czas po spotkaniu, aby bez pośpiechu zapisać wrażenia i odpocząć.'
   }
 ];
 
@@ -191,7 +191,7 @@ export const peopleAlsoAsk = [
   {
     question: 'Ile kosztuje sesja regresji duchowej?',
     answer:
-      'Cena sesji regresji LBL w Instytucie Regresji zaczyna się od 1110 zł. Ostateczny wariant zależy od wybranej formy i zakresu spotkania, dlatego aktualną kwotę oraz dostępność terminu najlepiej potwierdzić przed rezerwacją. W pierwszej wiadomości możesz od razu zapytać o koszt, formę online lub spotkanie w Rzeszowie.'
+      'Cena sesji regresji LBL w Instytucie Regresji zaczyna się od 1200 zł. Ostateczny wariant zależy od wybranej formy i zakresu spotkania, dlatego aktualną kwotę oraz dostępność terminu najlepiej potwierdzić przed rezerwacją. W pierwszej wiadomości możesz od razu zapytać o koszt, formę online lub spotkanie w Rzeszowie.'
   },
   {
     question: 'Jak przygotować pytania do sesji regresji?',

@@ -5,14 +5,14 @@ import { siteData } from '../content/siteData';
 export const prerender = true;
 
 const staticPages = [
-  { path: '/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-08-02' },
-  { path: '/life-between-lives/', priority: '0.9', changefreq: 'monthly', lastmod: '2026-08-02' },
-  { path: '/regresja-miedzy-wcieleniami/', priority: '0.9', changefreq: 'monthly', lastmod: '2026-07-22' },
-  { path: '/regresja-poprzednich-wcielen/', priority: '0.8', changefreq: 'monthly', lastmod: '2026-07-22' },
-  { path: '/o-macieju/', priority: '0.8', changefreq: 'monthly', lastmod: '2026-07-22' },
-  { path: '/sesja/', priority: '0.9', changefreq: 'weekly', lastmod: '2026-07-19' },
-  { path: '/artykuly/', priority: '0.8', changefreq: 'weekly', lastmod: '2026-07-19' },
-  { path: '/faq/', priority: '0.7', changefreq: 'monthly', lastmod: '2026-07-19' },
+  { path: '/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-17' },
+  { path: '/life-between-lives/', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-17' },
+  { path: '/regresja-miedzy-wcieleniami/', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-17' },
+  { path: '/regresja-poprzednich-wcielen/', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-17' },
+  { path: '/o-macieju/', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-17' },
+  { path: '/sesja/', priority: '0.9', changefreq: 'weekly', lastmod: '2026-12-17' },
+  { path: '/artykuly/', priority: '0.8', changefreq: 'weekly', lastmod: '2026-12-17' },
+  { path: '/faq/', priority: '0.7', changefreq: 'monthly', lastmod: '2026-12-17' },
   { path: '/polityka-prywatnosci/', priority: '0.3', changefreq: 'yearly', lastmod: '2026-07-19' }
 ];
 
@@ -23,7 +23,7 @@ export const GET: APIRoute = () => {
       path: `/artykuly/${article.slug}/`,
       priority: '0.7',
       changefreq: 'monthly',
-      lastmod: article.modified
+      lastmod: article.modified > "2026-12-17" ? article.modified : "2026-12-17"
     }))
   ];
 

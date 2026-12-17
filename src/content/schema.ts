@@ -92,7 +92,7 @@ export function serviceSchema() {
       '@type': 'Offer',
       url: new URL('/sesja/#kontakt', siteData.domain).toString(),
       priceCurrency: 'PLN',
-      price: '1110',
+      priceSpecification: { '@type': 'PriceSpecification', minPrice: 1200, priceCurrency: 'PLN' },
       availability: 'https://schema.org/InStock'
     },
     availableChannel: {
